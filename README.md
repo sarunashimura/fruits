@@ -1,2 +1,2 @@
 # fruits
-aoutput
+output
